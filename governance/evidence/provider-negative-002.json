@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "kind": "codex-provider-disposable-negative-evidence",
+  "evidence_id": "provider-negative-002",
+  "recorded_date": "2026-12-03",
+  "scope": "Three disposable synthetic fixtures (strict behind-main rejection with a single-variable control, automatic head-branch deletion, App-bound required check with a single-variable control) and one read-only production observation after the owner bound Governance Qualification to the GitHub Actions App. Production was read only by the programs.",
+  "response_artifact": {
+    "path": "provider-negative-002.responses.json",
+    "sha256": "e45b058fc96b38639362cff33b945e89f8af2d9e9beb80a5b3b579a69002d21c",
+    "sha256_serialization": "canonical-json-ascii-plus-lf",
+    "record_count": 225
+  },
+  "programs_artifact": {
+    "path": "provider-negative-002.programs.json",
+    "sha256": "1c8ab7a4db56b95175cc9e94343de238782fcb8b4c6fd3f9310c027ab481b88c",
+    "sha256_serialization": "canonical-json-ascii-plus-lf"
+  },
+  "runs": {
+    "strict-update": {
+      "run_id": "20261113t113903z-222732b0",
+      "fixture": {
+        "full_name": "scnehaux/codex-provider-proof-20261113t113903z-222732b0",
+        "id": 1456526212,
+        "created_at": "2026-11-13T11:39:10Z",
+        "private": false,
+        "default_branch": "main"
+      },
+      "fixture_ruleset_id": 27197032,
+      "program_sha256": "ddab82d6dbe997a682ab58487f3113b5168f4b89457c25b980aa8e5366858b34",
+      "observations": {
+        "auto_delete_after_first_merge": "0022",
+        "behind_main_rejected": "0024",
+        "update_branch": "0026",
+        "missing_status_on_new_head_rejected": "0028",
+        "merge_after_status": "0030",
+        "auto_delete_after_second_merge": "0031"
+      },
+      "cleanup": {
+        "archived": true,
+        "repository_id": 1456526212,
+        "repository_deleted": false
+      },
+      "production_unchanged": true
+    },
+    "strict-control": {
+      "run_id": "20261113t114107z-3b2e7fed",
+      "fixture": {
+        "full_name": "scnehaux/codex-provider-proof-20261113t114107z-3b2e7fed",
+        "id": 1456528155,
+        "created_at": "2026-11-13T11:41:16Z",
+        "private": false,
+        "default_branch": "main"
+      },
+      "fixture_ruleset_id": 27197098,
+      "program_sha256": "3157337c78c52376c0c1f8d90c722a6f73832bd0dd1d3d481721eb5c73ce1184",
+      "observations": {
+        "auto_delete_after_first_merge": "0022",
+        "behind_main_rejected": "0024",
+        "strict_relaxed": "0026",
+        "strict_relaxed_readback": "0027",
+        "same_merge_accepted": "0028",
+        "auto_delete_after_second_merge": "0029"
+      },
+      "single_variable": "strict_required_status_checks_policy",
+      "cleanup": {
+        "archived": true,
+        "repository_id": 1456528155,
+        "repository_deleted": false
+      },
+      "production_unchanged": true
+    },
+    "check-source": {
+      "run_id": "20261127t085410z-36a9c8b5",
+      "fixture": {
+        "full_name": "scnehaux/codex-provider-proof-20261127t085410z-36a9c8b5",
+        "id": 1474195944,
+        "created_at": "2026-11-27T08:54:18Z",
+        "private": false,
+        "default_branch": "main"
+      },
+      "fixture_ruleset_id": 28222184,
+      "program_sha256": "0060a185bf097408933a7797848196529205a306c27dae1bb94a309a747f6de1",
+      "observations": {
+        "user_status_posted": "0015",
+        "user_status_rejected_by_app_bound_check": "0017",
+        "binding_removed": "0019",
+        "binding_removed_readback": "0020",
+        "same_merge_accepted": "0021",
+        "auto_delete_after_merge": "0022"
+      },
+      "single_variable": "required_status_checks[].integration_id",
+      "cleanup": {
+        "archived": true,
+        "repository_id": 1474195944,
+        "repository_deleted": false
+      },
+      "production_unchanged": true
+    },
+    "production-after-binding": {
+      "run_id": "20261203t064822z-296e2ae0",
+      "read_only": true,
+      "program_sha256": "9ee0776c51b049b5018759700e91eea8d8e62c0d5748a05d55e1a8dcf56e24c0",
+      "observations": {
+        "ruleset": "0002",
+        "effective_rules": "0003",
+        "main": "0004",
+        "ruleset_dates": "0005",
+        "branches": "0006",
+        "closed_pulls": "0007"
+      },
+      "main_sha": "af5255f9c6c91c2dd2b6f983513c0853744118e5"
+    }
+  },
+  "production_change": {
+    "repository": "scnehaux/codex",
+    "ruleset_id": 23193929,
+    "performed_by": "owner, GitHub CLI, operator login",
+    "updated_at": "2026-12-03T13:44:25.678+07:00",
+    "change": "Governance Qualification required check bound to integration_id 15368 (GitHub Actions); no other field changed.",
+    "before_observed": {
+      "run": "check-source",
+      "sequence": "0002"
+    },
+    "after_observed": {
+      "run": "production-after-binding",
+      "sequence": "0002"
+    }
+  },
+  "main_history": {
+    "main_sha": "af5255f9c6c91c2dd2b6f983513c0853744118e5",
+    "first_parent_commits": 56,
+    "governance_qualification_success_by_actions": 54,
+    "without_qualification": [
+      "35ba5f427b8fcda41e8bb3a989cdf21cdf8e31cc",
+      "b2dd5ef7865c0e3758dd48b559abc02f57c9ff02"
+    ],
+    "without_merged_pull_request": [
+      "35ba5f427b8fcda41e8bb3a989cdf21cdf8e31cc",
+      "b2dd5ef7865c0e3758dd48b559abc02f57c9ff02",
+      "f4c9516919292dbc776f673e94ebed0a3d0064bc"
+    ],
+    "ruleset_created_at": "2026-09-14T00:32:07.896+07:00",
+    "exceptions": {
+      "35ba5f427b8fcda41e8bb3a989cdf21cdf8e31cc": "Genesis root; no CI existed before the root commit.",
+      "b2dd5ef7865c0e3758dd48b559abc02f57c9ff02": "Accidental direct push before the ruleset existed; its qualification run was cancelled; reverted 14 seconds later.",
+      "f4c9516919292dbc776f673e94ebed0a3d0064bc": "Direct-push revert of b2dd5ef before the ruleset existed; restores the exact prior tree; qualified."
+    }
+  },
+  "branch_hygiene": {
+    "production_branches": [
+      "main"
+    ],
+    "merged_pull_requests": 53,
+    "open_to_merge_hours": {
+      "median": 1.1,
+      "max": 463.9
+    }
+  },
+  "claims": {
+    "scoped_provider_operations_observed": true,
+    "strict_behind_main_rejection_isolated": true,
+    "app_bound_check_rejects_user_status_isolated": true,
+    "automatic_head_branch_deletion_observed": true,
+    "production_mutations_performed_by_programs": false,
+    "production_ruleset_changed_by_owner": true,
+    "full_mirror_equivalence_proven": false,
+    "effective_enforcement_proven": false,
+    "authority_app_scope_widened": false,
+    "stale_approval_proven": false
+  },
+  "limits": [
+    "Fixture rules copy production rules but replace App-bound checks with a synthetic context; they are isolated mechanics, not a production mirror.",
+    "Production evidence is a read-only observation; no forbidden operation was attempted against scnehaux/codex.",
+    "Open-to-merge time bounds pull-request lifetime, not branch creation time.",
+    "Records are operator evidence, not a provider signature or an independent audit."
+  ]
+}
