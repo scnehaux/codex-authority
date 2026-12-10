@@ -1,0 +1,28 @@
+{
+  "authority": {
+    "default_branch": "main",
+    "mode": "privileged-explicit",
+    "repository": "scnehaux/codex-authority"
+  },
+  "candidate": {
+    "base_sha": "f54367bcc80ae630176be1002a027d0b8d1ff2d7",
+    "changed_files": [
+      "PLAN.md",
+      "ROADMAP.md",
+      "governance/releases/README.md",
+      "tests/control/governance/test_release.py"
+    ],
+    "head_sha": "31061c475d5959d537d3be9f7fabd9f0f5c68000",
+    "pull_request": 64,
+    "repository": "scnehaux/codex"
+  },
+  "claims": {
+    "candidate_code_executed": false,
+    "credentials_used": false,
+    "exact_candidate_binding": true
+  },
+  "contract_version": 1,
+  "decision": "pass",
+  "kind": "codex-privileged-validation-attestation",
+  "scope": "protected-governance-maintenance"
+}
