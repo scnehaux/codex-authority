@@ -1,0 +1,42 @@
+{
+  "authority": {
+    "default_branch": "main",
+    "mode": "privileged-explicit",
+    "repository": "scnehaux/codex-authority"
+  },
+  "candidate": {
+    "base_sha": "af5255f9c6c91c2dd2b6f983513c0853744118e5",
+    "changed_files": [
+      "MATURITY.md",
+      "PLAN.md",
+      "ROADMAP.md",
+      "engine/adapters/scm/github.py",
+      "engine/adapters/scm/github_activation.py",
+      "engine/adapters/scm/github_live.py",
+      "engine/control/governance/scm_observer.py",
+      "engine/control/governance/scm_policy.py",
+      "governance/github/README.md",
+      "governance/github/evidence/registry-reconciliation-003.json",
+      "governance/github/main-ruleset.json",
+      "governance/normative-control-registry.yaml",
+      "governance/scm/enforcement-policy.yaml",
+      "tests/INDEX.md",
+      "tests/adapters/scm/test_github.py",
+      "tests/adapters/scm/test_github_live.py",
+      "tests/control/governance/test_registry_reconciliation.py",
+      "tests/control/governance/test_scm_policy.py"
+    ],
+    "head_sha": "27ea9c743ee0882ec0dc5d7174b26a10cce74f13",
+    "pull_request": 62,
+    "repository": "scnehaux/codex"
+  },
+  "claims": {
+    "candidate_code_executed": false,
+    "credentials_used": false,
+    "exact_candidate_binding": true
+  },
+  "contract_version": 1,
+  "decision": "pass",
+  "kind": "codex-privileged-validation-attestation",
+  "scope": "protected-governance-maintenance"
+}
