@@ -1,0 +1,53 @@
+{
+  "authority": {
+    "default_branch": "main",
+    "mode": "privileged-explicit",
+    "repository": "scnehaux/codex-authority"
+  },
+  "candidate": {
+    "base_sha": "85554fa90bc75349a640305ad3468fcd08246d9d",
+    "changed_files": [
+      "MATURITY.md",
+      "Makefile",
+      "PLAN.md",
+      "ROADMAP.md",
+      "engine/control/INDEX.md",
+      "engine/control/auditors/registry_integrity_auditor.py",
+      "engine/control/config/loader.py",
+      "engine/control/framework/relationships.py",
+      "engine/control/governance/committed_mutation.py",
+      "engine/control/governance/relationships.py",
+      "engine/control/parsing/markdown_ast.py",
+      "engine/control/repository/git_ingestion.py",
+      "engine/control/validators/base.py",
+      "governance/github/README.md",
+      "governance/github/evidence/registry-reconciliation-004.json",
+      "governance/normative-control-registry.yaml",
+      "tests/INDEX.md",
+      "tests/control/auditors/test_registry_integrity_auditor.py",
+      "tests/control/config/test_loader.py",
+      "tests/control/framework/test_executable_framework.py",
+      "tests/control/framework/test_relationship_runtime.py",
+      "tests/control/governance/test_committed_mutation.py",
+      "tests/control/governance/test_readiness.py",
+      "tests/control/governance/test_registry_reconciliation.py",
+      "tests/control/governance/test_relationships.py",
+      "tests/control/parsing/test_markdown_ast.py",
+      "tests/control/repository/test_git_ingestion.py",
+      "tests/scripts/test_governance_scripts.py",
+      "tests/support/validators.py"
+    ],
+    "head_sha": "bbb8c69340e02ff95bb3aa3418a7d9187ec86ae3",
+    "pull_request": 63,
+    "repository": "scnehaux/codex"
+  },
+  "claims": {
+    "candidate_code_executed": false,
+    "credentials_used": false,
+    "exact_candidate_binding": true
+  },
+  "contract_version": 1,
+  "decision": "pass",
+  "kind": "codex-privileged-validation-attestation",
+  "scope": "protected-governance-maintenance"
+}
