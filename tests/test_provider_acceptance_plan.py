@@ -33,7 +33,7 @@ def snapshot():
             }},
             {"type": "required_status_checks", "parameters": {
                 "strict_required_status_checks_policy": True, "do_not_enforce_on_create": False,
-                "required_status_checks": [{"context": "Governance Qualification"},
+                "required_status_checks": [{"context": "Governance Qualification", "integration_id": 15368},
                     {"context": "Codex Governance Authority", "integration_id": 4864946}],
             }},
         ],
@@ -138,6 +138,9 @@ class ProviderAcceptancePlanTests(unittest.TestCase):
             lambda p: p["required_status_checks"][1].update(integration_id=15368),
             lambda p: p["required_status_checks"][1].update(context="other"),
             lambda p: p["required_status_checks"][1].update(context=[]),
+            lambda p: p["required_status_checks"][0].pop("integration_id"),
+            lambda p: p["required_status_checks"][0].update(integration_id=4864946),
+            lambda p: p["required_status_checks"][0].update(integration_id=True),
         ]
         for mutate in mutations:
             data = snapshot()
