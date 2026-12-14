@@ -1,0 +1,31 @@
+{
+  "approver": {
+    "github": "anshacerbia2",
+    "name": "Ansha Cerbia",
+    "role": "repository owner acting as ARB (GDC-003 section 3.2)"
+  },
+  "decision": "approve",
+  "kind": "codex-arb-approval-record",
+  "review": {
+    "date": "2026-12-14",
+    "notes": "Owner review of Codex PR 66 score sheet: GDC-005 version classes now decided by conformance per Semantic Versioning 2.0.0, with removal or lowering of an obligation always Major and a higher-class tie-break; Minor 1.1.0 accepted; GDC-010 1.0.1 misclassification disclosed and accepted without re-versioning; no control delta; criterion 1 filler wording unchanged and accepted.",
+    "rubric": "GDC-002",
+    "score": "9/10"
+  },
+  "review_exception": {
+    "author_is_approver": true,
+    "exit_condition": "independent qualified reviewer count reaches 2",
+    "reason": "fewer than 2 independent qualified reviewers",
+    "status": "active-zero-mandatory-approvals"
+  },
+  "schema_version": 1,
+  "subject": {
+    "base_sha": "321762d80efe81085bf062d7231dfe257a0d55c8",
+    "document": "GDC-005",
+    "head_sha": "6a0c2bcf652eda6a35a0710d00ab83a87e1c4061",
+    "pull_request": 66,
+    "repository": "scnehaux/codex",
+    "status": "approved",
+    "version": "1.1.0"
+  }
+}
