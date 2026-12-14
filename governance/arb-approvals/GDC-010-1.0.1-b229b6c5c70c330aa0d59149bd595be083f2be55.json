@@ -1,0 +1,31 @@
+{
+  "approver": {
+    "github": "anshacerbia2",
+    "name": "Ansha Cerbia",
+    "role": "repository owner acting as ARB (GDC-003 section 3.2)"
+  },
+  "decision": "approve",
+  "kind": "codex-arb-approval-record",
+  "review": {
+    "date": "2026-12-11",
+    "notes": "Owner review of Codex PR 65 score sheet: waiver audit and ADR validator now read expiry_date with the canonical governance date parser and evaluation date, so quoted and unquoted dates are one value and a malformed date is an ERROR, not a crash; patch version 1.0.1 accepted; no control delta; criterion 1 filler wording unchanged and accepted.",
+    "rubric": "GDC-002",
+    "score": "9/10"
+  },
+  "review_exception": {
+    "author_is_approver": true,
+    "exit_condition": "independent qualified reviewer count reaches 2",
+    "reason": "fewer than 2 independent qualified reviewers",
+    "status": "active-zero-mandatory-approvals"
+  },
+  "schema_version": 1,
+  "subject": {
+    "base_sha": "f39434f75d95f2231fc44619bbde4d1291f76840",
+    "document": "GDC-010",
+    "head_sha": "b229b6c5c70c330aa0d59149bd595be083f2be55",
+    "pull_request": 65,
+    "repository": "scnehaux/codex",
+    "status": "approved",
+    "version": "1.0.1"
+  }
+}
