@@ -15,6 +15,7 @@ import re
 PRODUCTION = "scnehaux/codex"
 RULESET_ID = 23193929
 APP_ID = 4864946
+ACTIONS_APP_ID = 15368  # GitHub Actions: the only source of Governance Qualification (Codex #62)
 RUN_ID = re.compile(r"[0-9]{8}t[0-9]{6}z-[0-9a-f]{8}")
 SHA = re.compile(r"[0-9a-f]{40}")
 RULE_TYPES = {"deletion", "non_fast_forward", "required_linear_history",
@@ -92,6 +93,9 @@ def validated_rules(snapshot: dict) -> dict[str, dict]:
     by_context = {c.get("context"): c for c in checks}
     require(set(by_context) == {"Governance Qualification", "Codex Governance Authority"},
             "source-check-contexts")
+    qualification = by_context["Governance Qualification"]
+    require(type(qualification.get("integration_id")) is int and
+            qualification["integration_id"] == ACTIONS_APP_ID, "qualification-source-changed")
     authority = by_context["Codex Governance Authority"]
     require(type(authority.get("integration_id")) is int and
             authority["integration_id"] == APP_ID, "authority-source-changed")
