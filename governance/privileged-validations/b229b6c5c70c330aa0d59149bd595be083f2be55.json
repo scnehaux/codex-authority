@@ -1,0 +1,34 @@
+{
+  "authority": {
+    "default_branch": "main",
+    "mode": "privileged-explicit",
+    "repository": "scnehaux/codex-authority"
+  },
+  "candidate": {
+    "base_sha": "f39434f75d95f2231fc44619bbde4d1291f76840",
+    "changed_files": [
+      "PLAN.md",
+      "ROADMAP.md",
+      "engine/control/auditors/waiver_auditor.py",
+      "engine/control/validators/domains/adr_validator.py",
+      "governance/GDC-010-adr-guideline.md",
+      "scripts/waiver-expiry-check.py",
+      "tests/INDEX.md",
+      "tests/control/auditors/test_waiver_auditor.py",
+      "tests/control/governance/test_registry_reconciliation.py",
+      "tests/control/validators/domains/test_adr_validator.py"
+    ],
+    "head_sha": "b229b6c5c70c330aa0d59149bd595be083f2be55",
+    "pull_request": 65,
+    "repository": "scnehaux/codex"
+  },
+  "claims": {
+    "candidate_code_executed": false,
+    "credentials_used": false,
+    "exact_candidate_binding": true
+  },
+  "contract_version": 1,
+  "decision": "pass",
+  "kind": "codex-privileged-validation-attestation",
+  "scope": "protected-governance-maintenance"
+}
