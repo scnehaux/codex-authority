@@ -179,9 +179,14 @@ src/codex_authority/                pure authority orchestration, permit, and pr
 integrations/github-app-publisher/  isolated GitHub App publication boundary
 scripts/                            repository/security invariants and controlled issuers
 tests/                              fail-closed behavior and contract tests
+ops/                                owner operation scripts for the publication cycle
 docs/                               implementation-local architecture notes
+docs/operations/                    workstation setup, publication cycle, new repository pair
 .github/                            CI and ownership
 ```
+
+Maintainers start with [workstation setup](docs/operations/workstation-setup.md) and run every Codex PR through
+[the publication cycle](docs/operations/publication-cycle.md).
 
 Normative architecture artifacts for Codex and Codex Authority belong in
 `scnehaux/codex-architecture`. Documents in this repository are implementation
