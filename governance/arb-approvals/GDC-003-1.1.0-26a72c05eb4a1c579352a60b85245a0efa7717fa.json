@@ -1,0 +1,31 @@
+{
+  "approver": {
+    "github": "anshacerbia2",
+    "name": "Ansha Cerbia",
+    "role": "repository owner acting as ARB (GDC-003 section 3.2)"
+  },
+  "decision": "approve",
+  "kind": "codex-arb-approval-record",
+  "review": {
+    "date": "2026-12-15",
+    "notes": "Owner review of Codex PR 67 score sheet: immutable governance release tags (GDC-003 3.1) with refusal test evidence; eight overstated registry records returned to pending; filler wording accepted.",
+    "rubric": "GDC-002",
+    "score": "9/10"
+  },
+  "review_exception": {
+    "author_is_approver": true,
+    "exit_condition": "independent qualified reviewer count reaches 2",
+    "reason": "fewer than 2 independent qualified reviewers",
+    "status": "active-zero-mandatory-approvals"
+  },
+  "schema_version": 1,
+  "subject": {
+    "base_sha": "944dd6c2309fa6d03ff51a0fca46cdf5eb9c5620",
+    "document": "GDC-003",
+    "head_sha": "26a72c05eb4a1c579352a60b85245a0efa7717fa",
+    "pull_request": 67,
+    "repository": "scnehaux/codex",
+    "status": "approved",
+    "version": "1.1.0"
+  }
+}
