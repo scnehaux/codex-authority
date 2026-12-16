@@ -1,0 +1,31 @@
+{
+  "approver": {
+    "github": "anshacerbia2",
+    "name": "Ansha Cerbia",
+    "role": "repository owner acting as ARB (GDC-003 section 3.2)"
+  },
+  "decision": "approve",
+  "kind": "codex-arb-approval-record",
+  "review": {
+    "date": "2026-12-16",
+    "notes": "Relationship table: active TDD needs an approved parent SAD; PAD lists at least one SAD. Major.",
+    "rubric": "GDC-002",
+    "score": "10/10"
+  },
+  "review_exception": {
+    "author_is_approver": true,
+    "exit_condition": "independent qualified reviewer count reaches 2",
+    "reason": "fewer than 2 independent qualified reviewers",
+    "status": "active-zero-mandatory-approvals"
+  },
+  "schema_version": 1,
+  "subject": {
+    "base_sha": "202687b55cb620704308ad1a362efc75b2f01fce",
+    "document": "GDC-000",
+    "head_sha": "1a9bd4297bd8cefd526880f99e30f2ebd51418a7",
+    "pull_request": 68,
+    "repository": "scnehaux/codex",
+    "status": "approved",
+    "version": "2.0.0"
+  }
+}
