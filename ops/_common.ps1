@@ -5,6 +5,9 @@ $ErrorActionPreference = "Stop"
 
 function Run {
     param([scriptblock]$Block)
+    # The exit code decides whether a native tool failed. Its stderr does not: in Windows PowerShell 5.1, when the
+    # script's output is redirected, a git line-ending warning becomes an error record and "Stop" would abort here.
+    $ErrorActionPreference = "Continue"
     & $Block
     if ($LASTEXITCODE) { throw "STOP: '$Block' failed ($LASTEXITCODE)" }
 }

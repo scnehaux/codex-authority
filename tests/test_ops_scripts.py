@@ -34,6 +34,11 @@ class OpsScriptTests(unittest.TestCase):
     def test_powershell_scripts_load_the_shared_settings_and_stop_on_error(self):
         common = (OPS / "_common.ps1").read_text(encoding="ascii")
         self.assertIn('$ErrorActionPreference = "Stop"', common)
+        # Run judges native tools by exit code only, so redirected stderr warnings cannot abort a cycle step.
+        run = common[common.index("function Run {") :]
+        run = run[: run.index("\n}\n")]
+        self.assertIn('$ErrorActionPreference = "Continue"', run)
+        self.assertIn("if ($LASTEXITCODE) { throw", run)
         for path in OPS.glob("*.ps1"):
             if path.name == "_common.ps1":
                 continue
