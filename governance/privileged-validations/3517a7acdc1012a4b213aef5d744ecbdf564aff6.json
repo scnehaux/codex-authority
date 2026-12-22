@@ -1,0 +1,50 @@
+{
+  "authority": {
+    "default_branch": "main",
+    "mode": "privileged-explicit",
+    "repository": "scnehaux/codex-authority"
+  },
+  "candidate": {
+    "base_sha": "84354b20f6d7c4ecc8873d9d884f8db4a448704b",
+    "changed_files": [
+      ".github/workflows/governance.yml",
+      "LICENSE",
+      "Makefile",
+      "PLAN.md",
+      "ROADMAP.md",
+      "engine/control/INDEX.md",
+      "engine/control/auditors/registry_integrity_auditor.py",
+      "engine/control/config/constants.py",
+      "engine/control/framework/artifacts.py",
+      "engine/control/framework/equivalence.py",
+      "engine/control/framework/executable.py",
+      "engine/control/framework/relationships.py",
+      "engine/control/governance/dependency_update.py",
+      "engine/control/governance/readiness.py",
+      "engine/control/governance/severity_enforcement.py",
+      "engine/interfaces/cli.py",
+      "governance/framework/source-layout.yaml",
+      "pyproject.toml",
+      "setup.py",
+      "tests/INDEX.md",
+      "tests/control/auditors/test_registry_integrity_auditor.py",
+      "tests/control/governance/test_dependency_update.py",
+      "tests/control/governance/test_readiness.py",
+      "tests/interfaces/test_cli_extra.py",
+      "tests/scripts/test_governance_scripts.py",
+      "tests/scripts/test_temporary_tool_hygiene.py"
+    ],
+    "head_sha": "3517a7acdc1012a4b213aef5d744ecbdf564aff6",
+    "pull_request": 72,
+    "repository": "scnehaux/codex"
+  },
+  "claims": {
+    "candidate_code_executed": false,
+    "credentials_used": false,
+    "exact_candidate_binding": true
+  },
+  "contract_version": 1,
+  "decision": "pass",
+  "kind": "codex-privileged-validation-attestation",
+  "scope": "protected-governance-maintenance"
+}
