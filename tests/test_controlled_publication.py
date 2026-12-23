@@ -170,14 +170,16 @@ class ControlledPublicationTests(unittest.TestCase):
         self.assertTrue(result["token_revoked"])
         self.assertEqual(len([c for c in transport.calls if c[0] == "POST" and c[1].endswith("/check-runs")]), 1)
 
-    def test_checked_in_config_is_disabled_after_pr72_publication(self):
-        with patch.object(target, "make_jwt") as key, patch.object(target, "_request") as request:
-            result = target.execute("absent", "absent", "absent")
-            self.assertEqual(result["status"], "controlled_publication_disabled")
-            with self.assertRaises(HandoverError):
-                target.execute("absent", "absent", "absent", write=True)
-            key.assert_not_called()
-            request.assert_not_called()
+    def test_checked_in_config_is_exact_pr73_activation(self):
+        a = target.load_configuration(target.CONFIG_PATH)
+        self.assertIsNotNone(a)
+        self.assertEqual(a["mode"], "attested-v2")
+        self.assertEqual(a['candidate'], {'repository': 'scnehaux/codex', 'pull_request': 73, 'head_sha': 'fb63dc8582eed7362ab21ca6c23be71a4b158c89', 'base_sha': 'ceb57e484edadf48e74b1c0b19683e1f899d0e34'})
+        self.assertEqual(a['permit_digest'], '91e7fe005f4b86c1b5ec54ecfcee835332022e1fd2e01092ebf2e12b270f4a7d')
+        self.assertEqual(a['evidence_sha256'], '3150fc4a41bfc79c8b4e8c7afebc7f35cf8edb9706d1eace8ae09d65d12d5061')
+        self.assertEqual(a['receipt_sha256'], 'e20365890a6f40ffbf2a4d68f2424e042c413804c4bac64b9d795227e44ac1e0')
+        self.assertEqual(a['authority_service_source_revision'], '5409031e6be99a847e4eae3501089bfc778d45a4')
+        self.assertEqual(a['publisher_source_revision'], '5409031e6be99a847e4eae3501089bfc778d45a4')
 
     def test_disabled_configuration_still_short_circuits(self):
         config = self.directory / "disabled.json"
