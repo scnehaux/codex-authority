@@ -1,0 +1,49 @@
+{
+  "authority": {
+    "default_branch": "main",
+    "mode": "privileged-explicit",
+    "repository": "scnehaux/codex-authority"
+  },
+  "candidate": {
+    "base_sha": "ceb57e484edadf48e74b1c0b19683e1f899d0e34",
+    "changed_files": [
+      "PLAN.md",
+      "ROADMAP.md",
+      "engine/control/INDEX.md",
+      "engine/control/auditors/graph_auditor.py",
+      "engine/control/config/loader.py",
+      "engine/control/framework/artifacts.py",
+      "engine/control/framework/contracts.py",
+      "engine/control/framework/executable.py",
+      "engine/control/framework/relationships.py",
+      "engine/control/governance/classification.py",
+      "engine/control/linting/facade.py",
+      "engine/control/parsing/markdown_ast.py",
+      "engine/control/validation/pipeline.py",
+      "engine/control/validators/structure_rules.py",
+      "engine/interfaces/cli.py",
+      "governance/framework/company-packs/README.md",
+      "tests/INDEX.md",
+      "tests/control/config/test_loader.py",
+      "tests/control/framework/test_artifact_runtime.py",
+      "tests/control/framework/test_company_packs.py",
+      "tests/control/framework/test_executable_framework.py",
+      "tests/control/framework/test_relationship_runtime.py",
+      "tests/control/governance/test_classification.py",
+      "tests/interfaces/test_cli.py",
+      "tests/interfaces/test_cli_extra.py"
+    ],
+    "head_sha": "fb63dc8582eed7362ab21ca6c23be71a4b158c89",
+    "pull_request": 73,
+    "repository": "scnehaux/codex"
+  },
+  "claims": {
+    "candidate_code_executed": false,
+    "credentials_used": false,
+    "exact_candidate_binding": true
+  },
+  "contract_version": 1,
+  "decision": "pass",
+  "kind": "codex-privileged-validation-attestation",
+  "scope": "protected-governance-maintenance"
+}
